@@ -1,100 +1,131 @@
-<h1 align="center">Hi there, I'm Suhina Ray 👋</h1>
+<div align="center">
 
-<p align="center">
-  <b>Computer Science Student • Full-Stack Developer • AI Enthusiast</b>
+# Suhina Ray
+
+### Software Engineer • Full-Stack Developer • AI Enthusiast
+
+Building scalable web applications, AI-powered solutions, and digital products with a focus on performance, usability, and thoughtful design.
+
+<p>
+<a href="https://www.linkedin.com/in/suhina-ray-47738132a/">LinkedIn</a> •
+<a href="https://github.com/Suhina-Ray">GitHub</a> •
+<a href="mailto:your@email.com">Email</a>
 </p>
 
-<p align="center">
-I enjoy building intelligent applications, modern web experiences, and software that solves real-world problems. From AI-powered tools to responsive full-stack applications, I love turning ideas into products with clean code and thoughtful design.
-</p>
+</div>
 
 ---
 
-## 👩‍💻 About Me
+## About Me
 
-- 🎓 B.Tech Computer Science & Engineering @ Manipal University Jaipur
-- 💡 Passionate about AI, Full-Stack Development, and UI/UX
-- 🚀 Always learning new technologies and building practical projects
-- 🌱 Exploring Machine Learning, Cloud Computing, and System Design
-- 🤝 Open to collaborations on innovative projects and hackathons
+I'm a Computer Science student passionate about building software that solves real-world problems.
+
+My work spans full-stack web development, AI-powered applications, CRM platforms, automation tools, and modern user interfaces. I enjoy taking products from idea to deployment while focusing on clean architecture, scalable systems, and exceptional user experience.
+
+Currently exploring advanced backend engineering, machine learning, and cloud technologies.
 
 ---
 
-## 🛠 Tech Stack
+## Tech Stack
 
 ### Languages
-C • C++ • Python • JavaScript • SQL
+C • C++ • Python • JavaScript • TypeScript • SQL
 
 ### Frontend
-HTML • CSS • Tailwind CSS • React
+React • HTML • CSS • Tailwind CSS • Flutter
 
 ### Backend
-Node.js • Express • FastAPI
+Node.js • Express • FastAPI • REST APIs
 
 ### Databases
-MySQL • MongoDB
+MongoDB • MySQL • SQLite
 
 ### Tools
-Git • GitHub • VS Code • Figma • Postman
+Git • GitHub • Postman • VS Code • Figma
 
 ---
 
-## 🚀 Featured Projects
+# Featured Projects
 
-### 📚 ScholarSphere
-An AI-powered scholarship recommendation platform that helps students discover opportunities tailored to their academic profile.
+### 💬 TeleSpeak
+An AI-powered communication platform focused on intelligent conversations, real-time interactions, and modern user experiences.
 
-**Tech:** Flutter • FastAPI • SQL
-
----
-
-### 🍽️ Khide Peyeche?
-A premium Bengali fine-dining restaurant website inspired by heritage architecture and Bengali culture.
-
-**Tech:** HTML • CSS • JavaScript
+**Tech**
+React • Node.js • AI APIs
 
 ---
 
-### 🌦️ Weather Dashboard
-A responsive weather application with real-time forecasts and intuitive UI.
+### 🏢 BeyondSure CRM
+A production-ready Customer Relationship Management platform featuring authentication, dashboard analytics, lead management, customer workflows, and business automation.
 
-**Tech:** HTML • CSS • JavaScript
+**Tech**
+React • Express • MongoDB
+
+---
+
+### 🎓 ScholarSphere
+An AI-powered scholarship recommendation platform that intelligently matches students with scholarships based on eligibility and academic profiles.
+
+**Tech**
+Flutter • FastAPI • SQL
+
+---
+
+### 🍛 Khide Peyeche?
+A premium restaurant website inspired by Bengali heritage, storytelling, and luxury digital experiences.
+
+**Tech**
+HTML • CSS • JavaScript
 
 ---
 
 ### ♟ Chess Bot
-An intelligent chess-playing bot built for algorithmic gameplay and competitions.
+Algorithmic chess engine developed for competitive gameplay and strategic move generation.
 
 ---
 
-## 📈 GitHub Stats
+## Experience
 
-<p align="center">
+• Full-Stack Web Development
 
-<img height="170" src="https://github-readme-stats.vercel.app/api?username=Suhina-Ray&show_icons=true&theme=tokyonight"/>
+• AI Application Development
 
-<img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Suhina-Ray&layout=compact&theme=tokyonight"/>
+• REST API Development
 
-</p>
+• Responsive UI/UX
+
+• Database Design
+
+• Authentication & Authorization
+
+• Git & Agile Development
 
 ---
 
-## 🌱 Currently Learning
+## Current Focus
 
 - Artificial Intelligence
-- Machine Learning
-- Advanced React
-- Cloud Computing
 - System Design
+- Cloud Computing
+- Scalable Backend Architecture
+- Product Engineering
 
 ---
 
-## 📫 Let's Connect
-
-- 💼 LinkedIn: https://www.linkedin.com/in/suhina-ray-47738132a/
-
----
+## GitHub Stats
 
 <p align="center">
-<i>"Build things that make someone's day a little easier."</i>
+
+<img height="170" src="https://github-readme-stats.vercel.app/api?username=Suhina-Ray&show_icons=true&theme=transparent&hide_border=true"/>
+
+<img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Suhina-Ray&layout=compact&theme=transparent&hide_border=true"/>
+
 </p>
+
+---
+
+<div align="center">
+
+*"Building software that people genuinely enjoy using."*
+
+</div>
