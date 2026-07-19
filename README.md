@@ -1,84 +1,94 @@
-```md
 <div align="center">
 
-# Suhina Ray
+# Hi, I'm Suhina Ray 👋
 
 ### Software Engineer • Full-Stack Developer • AI Enthusiast
 
-Building scalable software, AI-powered applications, and modern digital experiences through clean architecture and thoughtful engineering.
+Building scalable software, AI-powered applications, and modern digital experiences with a focus on clean architecture, performance, and thoughtful user experience.
 
 <p>
-<a href="https://www.linkedin.com/in/suhina-ray-47738132a/">LinkedIn</a> •
-<a href="https://github.com/Suhina-Ray">GitHub</a> •
-<a href="mailto:your@email.com">Email</a>
+  <a href="https://www.linkedin.com/in/suhina-ray-47738132a/">LinkedIn</a> •
+  <a href="https://github.com/Suhina-Ray">GitHub</a> •
+  <a href="mailto:your@email.com">Email</a>
 </p>
-
----
-
-<img src="https://github-readme-stats.vercel.app/api?username=Suhina-Ray&show_icons=true&theme=transparent&hide_border=true&rank_icon=github" height="170"/>
-<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Suhina-Ray&layout=compact&theme=transparent&hide_border=true" height="170"/>
 
 </div>
 
 ---
 
-## About
+## About Me
 
-I'm a Computer Science undergraduate with a passion for building scalable web applications, AI-driven solutions, and intuitive user experiences. I enjoy transforming ideas into reliable software by combining clean code, modern technologies, and thoughtful design.
+I'm a Computer Science student passionate about building products that solve real-world problems.
 
-My interests include Full-Stack Development, Artificial Intelligence, System Design, and Product Engineering.
+My work spans **Full-Stack Development**, **Artificial Intelligence**, **CRM Platforms**, **Developer Tools**, and **Modern Web Applications**. I enjoy transforming ideas into production-ready software through clean code, scalable architecture, and intuitive user experiences.
+
+Currently exploring **Machine Learning**, **Cloud Computing**, and **System Design**.
 
 ---
 
 ## Tech Stack
 
 ### Languages
-C • C++ • Java • Python • JavaScript • TypeScript • SQL
+
+`C` `C++` `Java` `Python` `JavaScript` `TypeScript` `SQL`
 
 ### Frontend
-HTML5 • CSS3 • React • Tailwind CSS • Flutter
+
+`HTML5` `CSS3` `React` `Tailwind CSS` `Flutter`
 
 ### Backend
-Node.js • Express.js • FastAPI • REST APIs
 
-### Databases
-MongoDB • MySQL • SQLite
+`Node.js` `Express.js` `FastAPI` `REST APIs`
 
-### Technologies & Tools
-Git • GitHub • VS Code • Figma • Postman • npm • Linux
+### Database
 
-### Currently Exploring
-Cloud Computing • Machine Learning • System Design • Docker
+`MongoDB` `MySQL` `SQLite`
+
+### Tools & Technologies
+
+`Git` `GitHub` `Figma` `VS Code` `Postman` `Linux` `Docker` `npm`
 
 ---
 
 # Featured Projects
 
-### BeyondSure CRM
-Enterprise CRM platform featuring authentication, customer management, lead tracking, workflow automation, and analytics dashboards.
+### 🚀 BeyondSure CRM
 
-**Stack:** React • Node.js • Express • MongoDB
+Enterprise CRM platform built for customer relationship management, workflow automation, authentication, dashboards, and business analytics.
 
----
+**Stack**
 
-### TeleSpeak
-AI-powered communication platform focused on intelligent conversations, real-time interactions, and seamless user experience.
-
-**Stack:** React • Node.js • AI APIs
+React • Node.js • Express • MongoDB
 
 ---
 
-### ScholarSphere
+### 💬 TeleSpeak
+
+AI-powered communication platform designed for intelligent conversations, real-time interactions, and seamless collaboration.
+
+**Stack**
+
+React • Node.js • AI APIs
+
+---
+
+### 🎓 ScholarSphere
+
 AI-powered scholarship recommendation platform that intelligently matches students with scholarships based on eligibility and academic profiles.
 
-**Stack:** Flutter • FastAPI • SQL
+**Stack**
+
+Flutter • FastAPI • SQL
 
 ---
 
-### Chess Bot
-Algorithmic chess engine developed for competitive gameplay using search algorithms and strategic move generation.
+### ♟ Chess Bot
 
-**Stack:** C++ • Algorithms
+Competitive chess engine implementing search algorithms and strategic move generation.
+
+**Stack**
+
+C++ • Algorithms
 
 ---
 
@@ -87,28 +97,48 @@ Algorithmic chess engine developed for competitive gameplay using search algorit
 - Full-Stack Web Development
 - AI Application Development
 - REST API Development
-- Database Design
 - Authentication & Authorization
-- Responsive UI/UX Development
-- Git-based Collaborative Development
+- Database Design
+- Responsive UI Engineering
+- Agile & Git-Based Collaboration
 
 ---
 
 ## Hackathons & Achievements
 
-- 🏆 Top 3 Finalist — Dell FutureMinds AI Hackathon
-- 🏆 Winner — IEEE RAS Chess Bot Competition
-- 🏆 Winner — Skillful Coding Hackathon
-- 💼 Full-Stack Web Development Intern
-- 🚀 Passionate about building production-ready software and innovative solutions
+🏆 Top 3 Finalist — Dell FutureMinds AI Hackathon
+
+🏆 Winner — IEEE RAS Chess Bot Competition
+
+🏆 Winner — Skillful Coding Hackathon
+
+💼 Full-Stack Web Development Intern
 
 ---
 
-## GitHub Activity
+## Currently Learning
+
+- Artificial Intelligence
+- Machine Learning
+- Cloud Computing
+- System Design
+- Scalable Backend Architecture
+
+---
+
+## GitHub Statistics
 
 <p align="center">
 
-<img src="https://github-readme-streak-stats.herokuapp.com?user=Suhina-Ray&theme=github-dark-blue&hide_border=true"/>
+<img height="170" src="https://github-readme-stats.vercel.app/api?username=Suhina-Ray&show_icons=true&theme=transparent&hide_border=true&rank_icon=github"/>
+
+<img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Suhina-Ray&layout=compact&theme=transparent&hide_border=true"/>
+
+</p>
+
+<p align="center">
+
+<img src="https://streak-stats.demolab.com?user=Suhina-Ray&theme=github-dark-blue&hide_border=true"/>
 
 </p>
 
@@ -119,4 +149,3 @@ Algorithmic chess engine developed for competitive gameplay using search algorit
 *"Building software that is scalable, purposeful, and user-focused."*
 
 </div>
-```
