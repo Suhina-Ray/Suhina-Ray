@@ -18,17 +18,26 @@
 
 ## 👩‍💻 About Me
 
-I'm a Computer Science undergraduate at **Manipal University Jaipur**, currently interning as a **Full-Stack Developer at Telespeak Technologies**. I'm passionate about building products that solve real-world problems — spanning **Full-Stack Development**, **Artificial Intelligence**, **CRM Platforms**, and **Modern Web Applications**.
+I'm a Computer Science undergraduate at **Manipal University Jaipur**, currently interning as a **Full-Stack Developer at Telespeak Technologies**. I turn ideas into working software fast — and I like it best when it's a little ambitious.
 
-- 🔭 Currently building **HackBridge** — an AI-enabled hackathon management platform, in the finals of the Dell × MUJ AI Hackathon
-- 🌱 Exploring **Machine Learning**, **Cloud Computing**, and **System Design**
-- ⚡ Active member of **IEEE** and **GDSC** on campus
-- ♟️ Built **Bot's Gambit**, a competitive chess engine with minimax + alpha-beta pruning
-- 💬 Ask me about full-stack architecture, Firebase, or hackathon-speed prototyping
+```
+if (idea.isInteresting() && caffeine.level() > 0) {
+  build(idea);
+}
+```
+
+- 💼 Building AI-powered products at **Telespeak Technologies**
+- 🌱 Leveling up in **Machine Learning**, **Cloud Computing**, and **System Design**
+- ⚡ Active member of **IEEE** and **GDSC**, usually found at a hackathon on weekends
+- ♟️ Built **Bot's Gambit**, a chess engine that plays meaner than it should
+- 🏆 Collecting hackathon trophies one sleepless night at a time
+- 💬 Ask me about full-stack architecture, Firebase, or how to ship a demo in 36 hours
 
 <br>
 
-## 🛠️ Tech Stack
+## 🛠️ My Arsenal
+
+*The tools I reach for when it's 2am and the demo is due at 9.*
 
 <table>
 <tr>
@@ -90,16 +99,6 @@ I'm a Computer Science undergraduate at **Manipal University Jaipur**, currently
 <tr>
 <td width="50%" valign="top">
 
-### 🧠 HackBridge
-AI-enabled hackathon management platform with role-based dashboards, intelligent team formation, fairness-aware reviewer assignment, and live analytics. Finalist project for the Dell × MUJ AI Hackathon.
-
-`FastAPI` `PostgreSQL` `React` `Gemini AI` `Vapi`
-
-[Repo →](https://github.com/Suhina-Ray)
-
-</td>
-<td width="50%" valign="top">
-
 ### 🏢 BeyondSure
 Insurance broker / enterprise CRM dashboard built for workflow automation, authentication, analytics, and a polished business-facing UI.
 
@@ -108,8 +107,6 @@ Insurance broker / enterprise CRM dashboard built for workflow automation, authe
 [Repo →](https://github.com/Suhina-Ray)
 
 </td>
-</tr>
-<tr>
 <td width="50%" valign="top">
 
 ### 💬 TeleSpeak
@@ -120,24 +117,14 @@ AI-powered communication platform for intelligent conversations, real-time inter
 [Repo →](https://github.com/Suhina-Ray)
 
 </td>
+</tr>
+<tr>
 <td width="50%" valign="top">
 
 ### 🎓 ScholarSphere
 AI-powered scholarship recommendation platform matching students with scholarships based on eligibility and academic profile.
 
 `Flutter` `FastAPI` `SQL`
-
-[Repo →](https://github.com/Suhina-Ray)
-
-</td>
-</tr>
-<tr>
-<td width="50%" valign="top">
-
-### ♟️ Bot's Gambit
-Competitive chess engine implementing minimax with alpha-beta pruning for strategic move generation. Winner, IEEE RAS Chess Bot Competition.
-
-`C++` `Algorithms`
 
 [Repo →](https://github.com/Suhina-Ray)
 
@@ -153,6 +140,18 @@ AI-powered financial crime investigation system combining a rule-based fraud det
 
 </td>
 </tr>
+<tr>
+<td colspan="2" valign="top">
+
+### ♟️ Bot's Gambit
+Competitive chess engine implementing minimax with alpha-beta pruning — it does not go easy on you. Winner, IEEE RAS Chess Bot Competition.
+
+`C++` `Algorithms`
+
+[Repo →](https://github.com/Suhina-Ray)
+
+</td>
+</tr>
 </table>
 
 <br>
@@ -161,7 +160,6 @@ AI-powered financial crime investigation system combining a rule-based fraud det
 
 | Achievement | Event |
 |---|---|
-| 🥇 Finalist (Round 3) | Dell × MUJ AI Hackathon — *HackBridge* |
 | 🥉 Top 3 Finalist | Dell FutureMinds AI Hackathon |
 | 🏆 Winner | IEEE RAS Chess Bot Competition — *Bot's Gambit* |
 | 🏆 Winner | Skillful Coding Hackathon |
